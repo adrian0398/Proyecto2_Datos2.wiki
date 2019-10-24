@@ -8,7 +8,8 @@ Proyecto II - CE vs Students
 
 Profesor: Isaac Ramirez Herrera
 
-Estudiantes: 
+Estudiantes:
+
 Kevin Alanis Pineda - 2018083622
 Adrián López Vásquez - 2016108981
 
